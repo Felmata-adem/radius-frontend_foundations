@@ -1,30 +1,54 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Register for DevMeet</title>
+  <title>Register - DevMeet</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
-  <main>
-    <h1>Register for DevMeet</h1>
-    <form class="form" action="#" method="post">
-      <label for="name">Full name</label>
-      <input type="text" id="name" name="name" required>
+  <div class="page">
+    <header class="page__header">
+      <nav class="nav">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="index.html#about">About</a>
+        <a class="nav__link" href="index.html#speakers">Speakers</a>
+      </nav>
+    </header>
 
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required>
+    <main class="page__main">
+      <h1>Register for DevMeet</h1>
 
-      <label for="ticket">Ticket type</label>
-      <select id="ticket" name="ticket">
-        <option value="standard">Standard</option>
-        <option value="student">Student</option>
-        <option value="vip">VIP</option>
-      </select>
+      <form class="form" action="#" method="post">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
 
-      <button class="button" type="submit">Register</button>
-    </form>
-  </main>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="ticket">Ticket Type</label>
+        <select id="ticket" name="ticket" required>
+          <option value="">Choose a ticket</option>
+          <option value="standard">Standard</option>
+          <option value="vip">VIP</option>
+        </select>
+
+        <button class="button" type="submit">Register</button>
+      </form>
+    </main>
+
+    <footer class="page__footer">
+      <p>&copy; 2026 DevMeet Event. All rights reserved.</p>
+    </footer>
+  </div>
 </body>
 </html>
+

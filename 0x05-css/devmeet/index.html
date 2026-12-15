@@ -1,10 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevMeet Event Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
   <div class="page">
@@ -15,74 +23,101 @@
         <a class="nav__link" href="#schedule">Schedule</a>
       </nav>
     </header>
+
     <main class="page__main">
+      <section class="hero">
+        <h1 class="hero__title">Welcome to DevMeet</h1>
+        <p>Connect, learn and grow with developers.</p>
+      </section>
+
       <section id="about">
         <h2>About DevMeet</h2>
         <p>DevMeet is a one-day meetup for web developers.</p>
       </section>
+
       <section id="speakers">
-        <h2>Speakers</h2>
+        <h2>Our Speakers</h2>
+
         <article class="card">
+          <div class="card__avatar"></div>
           <h3 class="card__title">Amina Bekele</h3>
           <p>Frontend engineer and CSS teacher.</p>
         </article>
+
         <article class="card">
+          <div class="card__avatar"></div>
           <h3 class="card__title">Daniel Tesfaye</h3>
           <p>Accessibility specialist.</p>
         </article>
+
         <article class="card">
+          <div class="card__avatar"></div>
           <h3 class="card__title">Sara Hussen</h3>
           <p>Full-stack developer and mentor.</p>
         </article>
+
         <article class="card">
+          <div class="card__avatar"></div>
           <h3 class="card__title">Kebede Alemu</h3>
           <p>Git and open source advocate.</p>
         </article>
       </section>
+
       <section id="schedule">
-        <h2>Schedule</h2>
-        <table class="schedule">
-          <caption>DevMeet daily schedule</caption>
-          <thead>
-            <tr>
-              <th scope="col">Time</th>
-              <th scope="col">Session</th>
-              <th scope="col">Speaker</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">09:00</th>
-              <td>Opening keynote</td>
-              <td>Amina Bekele</td>
-            </tr>
-            <tr>
-              <th scope="row">10:30</th>
-              <td>Accessible HTML</td>
-              <td>Daniel Tesfaye</td>
-            </tr>
-            <tr>
-              <th scope="row">13:00</th>
-              <td>Full-stack tips</td>
-              <td>Sara Hussen</td>
-            </tr>
-            <tr>
-              <th scope="row">15:00</th>
-              <td>Git workflows</td>
-              <td>Kebede Alemu</td>
-            </tr>
-          </tbody>
-        </table>
+        <h2>Event Schedule</h2>
+
+        <div class="schedule-wrap">
+          <table class="schedule">
+            <caption>DevMeet daily schedule</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Session</th>
+                <th scope="col">Speaker</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">09:00</th>
+                <td>Opening keynote</td>
+                <td>Amina Bekele</td>
+              </tr>
+              <tr>
+                <th scope="row">10:30</th>
+                <td>Accessible HTML</td>
+                <td>Daniel Tesfaye</td>
+              </tr>
+              <tr>
+                <th scope="row">12:00</th>
+                <td>Lunch Break</td>
+                <td>All Speakers</td>
+              </tr>
+              <tr>
+                <th scope="row">13:00</th>
+                <td>Modern CSS</td>
+                <td>Sara Hussen</td>
+              </tr>
+              <tr>
+                <th scope="row">14:30</th>
+                <td>Git and Open Source</td>
+                <td>Kebede Alemu</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
     </main>
+
     <aside class="page__sidebar">
-      <h2>Venue</h2>
-      <p>Radius Training Center, Hall A.</p>
-      <p>Doors open at 08:30.</p>
+      <h2>Join DevMeet</h2>
+      <p>Meet developers and share knowledge.</p>
+      <a class="button" href="register.html">Register Now</a>
     </aside>
+
     <footer class="page__footer">
-      <p>&copy; 2026 DevMeet</p>
+      <p>&copy; 2026 DevMeet Event. All rights reserved.</p>
     </footer>
   </div>
 </body>
 </html>
+
